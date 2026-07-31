@@ -38,6 +38,26 @@ class WebAppBarResponsiveContent extends StatelessWidget {
                   ),
                 ),
               ),
+              if (contraints.maxWidth >= 400) ...[
+                const SizedBox(width: 8),
+                TextButton(
+                  onPressed: () {},
+                  child: Text(
+                    'Aprender',
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                if (contraints.maxWidth >= 500) ...[
+                  const SizedBox(width: 8),
+                  TextButton(
+                    onPressed: () {},
+                    child: Text(
+                      'Flutter',
+                      style: TextStyle(color: Colors.white),
+                    ),
+                  ),
+                ],
+              ],
             ],
           );
         },

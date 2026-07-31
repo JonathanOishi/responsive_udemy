@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:responsive_udemy/breakpoints.dart';
 import 'package:responsive_udemy/pages/home/widgets/app_bar/mobile_app_bar.dart';
 import 'package:responsive_udemy/pages/home/widgets/app_bar/web_app_bar.dart';
 
@@ -10,7 +11,7 @@ class HomePage extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, constraints) {
         return Scaffold(
-          appBar: constraints.maxWidth < 800
+          appBar: constraints.maxWidth < mobileBreakPoint
               ? PreferredSize(
                   preferredSize: Size(double.infinity, 56),
                   child: MobileAppBar(),
@@ -19,7 +20,7 @@ class HomePage extends StatelessWidget {
                   preferredSize: Size(double.infinity, 72),
                   child: WebAppBar(),
                 ),
-          drawer: Drawer(),
+          drawer: constraints.maxWidth < mobileBreakPoint ? Drawer() : null,
         );
       },
     );
