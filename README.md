@@ -1,17 +1,30 @@
 # responsive_udemy
 
-Curso focado em desenvolvimento de interfaces responsivas no Flutter para Mobile, Tablet, Web e Desktop. Aprendizado de LayoutBuilder, MediaQuery, Constraints, Responsive Framework e boas práticas para criar aplicações adaptáveis utilizando uma única base de código.
+Exercícios do curso de responsividade no Flutter (Udemy): uma página inicial que muda de layout entre celular e telas maiores (web e desktop).
 
-## Getting Started
+## O que pratiquei
 
-This project is a starting point for a Flutter application.
+- Breakpoint único: abaixo de 700 px de largura o layout é de celular (`lib/breakpoints.dart`)
+- `LayoutBuilder` para decidir o layout pela largura disponível
+- AppBar diferente para web e para celular
+- Seções da página e campo de busca que se ajustam à largura
 
-A few resources to get you started if this is your first Flutter project:
+## Estrutura
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```
+lib/
+  breakpoints.dart
+  pages/home/
+    home_page.dart
+    widgets/app_bar/    AppBar web e mobile
+    widgets/sections/   seções do topo e campo de busca
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Rodar
+
+```bash
+flutter pub get
+flutter run -d chrome
+```
+
+Curso feito na Udemy; este repositório tem só o código que escrevi acompanhando as aulas.
